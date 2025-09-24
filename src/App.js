@@ -1,11 +1,11 @@
-import logo from './logo.svg';
-import './App.css';
-import Productlist from './Productlist';
+import "./App.css";
+import ProductList from "./Productlist";
+
 
 function App() {
   return (
     <div className="App">
-      <Productlist></Productlist>
+      <ProductList/>
     </div>
   );
 }
